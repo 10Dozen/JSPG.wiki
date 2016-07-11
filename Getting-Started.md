@@ -12,4 +12,5 @@ Each scene has several properties:
  - If not given or `Scene` -- scene description will be drawn as simple scene bubble;
  - `Dialog` -- scene with portrait, displayed in the left corner of the bubble;
  - `Title` and `Subtitle` -- can be used to draw the begining of the game or chapter.
-<br />`portrait` - URL for portrait image (only used when scene type is 'Dialog')
+
+`portrait` - URL for portrait image (only used when scene type is 'Dialog')
