@@ -27,3 +27,8 @@ Each action that placed in `Scene.actions` has several properties:
 <br />`desc` - description displayed in answer bubble (string, optional). If not given - `name` is displayed.
 <br />`portrait` - URL for portrait image (string, only used when action type is 'Dialog')
 <br />`exec` - code to execute once action is selected (string)
+
+##### Some API
+**Game.showScene(Scenes.SceneName)** or **Game.goTo("SceneName")**
+<br />Shows given scene
+
