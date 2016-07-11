@@ -7,7 +7,7 @@ The game flow is simple -- the game draws the scene and then several actions app
 
 ##### Scenes
 Each scene has several properties:
-<br />`desc` - scene text description (e.g. 'Today is a beautiful day'). It can be single (string) or (array) of strings. Each (sting) will be displayed in separate bubble, one by one.
+<br />`desc` - scene text description (e.g. 'Today is a beautiful day'). It can be single (string) or (array) of strings. Each (string) will be displayed in separate bubble, one by one.
 <br />`type` - type of the scene (string, optional). Next types are available:
  - If not given or `Scene` -- scene description will be drawn as simple scene bubble;
  - `Dialog` -- scene with portrait, displayed in the left corner of the bubble;
@@ -23,7 +23,7 @@ Each scene has several properties:
 ##### Actions
 Each action that placed in `Scene.actions` has several properties:
 <br />`type` - type of the action (string, optional). `Dialog` -- action bubble will be displayed, if not given - simple action bubble will be displayed on answer.
-<br />`name` - displayed action name.
+<br />`name` - (string) displayed action name.
 <br />`desc` - description displayed in answer bubble (string, optional). If not given - `name` is displayed.
 <br />`portrait` - URL for portrait image (string, only used when action type is 'Dialog')
 <br />`exec` - code to execute once action is selected (string)
@@ -32,3 +32,8 @@ Each action that placed in `Scene.actions` has several properties:
 **Game.showScene(Scenes.SceneName)** or **Game.goTo("SceneName")**
 <br />Shows given scene
 
+<br />**Game.AH.hideActionButtons()**
+<br />Hides actions from screen
+
+<br />**Game.AH.showActionButtons()**
+<br />Shows current actions
