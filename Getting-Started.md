@@ -32,8 +32,8 @@ Each action that placed in `Scene.actions` has several properties:
 **Game.showScene(Scenes.SceneName)** or **Game.goTo("SceneName")**
 <br />Shows given scene
 
-<br />**Game.AH.hideActionButtons()**
+**Game.AH.hideActionButtons()**
 <br />Hides actions from screen
 
-<br />**Game.AH.showActionButtons()**
+**Game.AH.showActionButtons()**
 <br />Shows current actions
