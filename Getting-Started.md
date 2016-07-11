@@ -14,3 +14,16 @@ Each scene has several properties:
  - `Title` and `Subtitle` -- can be used to draw the begining of the game or chapter.
 
 `portrait` - URL for portrait image (only used when scene type is 'Dialog')
+<br />`exec` - code to execute. Where;
+ - `exec.pre` -- code to execute before scene appears
+ - `exec.post` -- code to execute after scene appears
+
+`actions` - object that contains scene actions (optional)
+
+##### Actions
+Each action that placed in `Scene.actions` has several properties:
+<br />`type` - type of the action (optional). `Dialog` -- action bubble will be displayed,
+<br />`name`
+<br />`desc`
+<br />`portrait`
+<br />`exec`
