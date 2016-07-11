@@ -8,22 +8,22 @@ The game flow is simple -- the game draws the scene and then several actions app
 ##### Scenes
 Each scene has several properties:
 <br />`desc` - scene text description (e.g. 'Today is a beautiful day'). It can be single (string) or (array) of strings. Each (sting) will be displayed in separate bubble, one by one.
-<br />`type` - type of the scene (optional). Next types are available:
+<br />`type` - type of the scene (string, optional). Next types are available:
  - If not given or `Scene` -- scene description will be drawn as simple scene bubble;
  - `Dialog` -- scene with portrait, displayed in the left corner of the bubble;
  - `Title` and `Subtitle` -- can be used to draw the begining of the game or chapter.
 
-`portrait` - URL for portrait image (only used when scene type is 'Dialog')
+`portrait` - URL for portrait image (string, only used when scene type is 'Dialog')
 <br />`exec` - code to execute. Where;
- - `exec.pre` -- code to execute before scene appears
- - `exec.post` -- code to execute after scene appears
+ - `exec.pre` -- (string) code to execute before scene appears
+ - `exec.post` -- (string) code to execute after scene appears
 
-`actions` - object that contains scene actions (optional)
+`actions` - object that contains scene actions (object, optional)
 
 ##### Actions
 Each action that placed in `Scene.actions` has several properties:
-<br />`type` - type of the action (optional). `Dialog` -- action bubble will be displayed, if not given - simple action bubble will be displayed on answer.
+<br />`type` - type of the action (string, optional). `Dialog` -- action bubble will be displayed, if not given - simple action bubble will be displayed on answer.
 <br />`name` - displayed action name.
-<br />`desc` - description displayed in answer bubble (optional). If not given - `name` is displayed.
-<br />`portrait` - URL for portrait image (only used when action type is 'Dialog')
-<br />`exec` - code to execute once action is selected
+<br />`desc` - description displayed in answer bubble (string, optional). If not given - `name` is displayed.
+<br />`portrait` - URL for portrait image (string, only used when action type is 'Dialog')
+<br />`exec` - code to execute once action is selected (string)
