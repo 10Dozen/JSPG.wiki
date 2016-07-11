@@ -28,7 +28,7 @@ Each action that placed in `Scene.actions` has several properties:
 <br />`portrait` - URL for portrait image (string, only used when action type is 'Dialog')
 <br />`exec` - code to execute once action is selected (string)
 
-##### Some API
+#### Some API stuff
 **Game.showScene(Scenes.SceneName)** or **Game.goTo("SceneName")**
 <br />Shows given scene
 
