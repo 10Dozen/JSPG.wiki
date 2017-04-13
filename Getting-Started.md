@@ -24,6 +24,7 @@ Each scene has several properties:
 Each action that placed in `Scene.actions` has several properties:
 <br />`type` - type of the action (string, optional). 
  - `Dialog` -- action bubble will be displayed, 
+ - `Hidden` -- no action bubble will be displayed,
  - if not given -- simple action bubble will be displayed on answer.
 
 `name` - (string) displayed action name.
