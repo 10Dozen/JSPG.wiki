@@ -26,7 +26,7 @@ Each action that placed in `Scene.actions` has several properties:
  - `Dialog` -- action bubble will be displayed, 
  - if not given -- simple action bubble will be displayed on answer.
 
-<br />`name` - (string) displayed action name.
+`name` - (string) displayed action name.
 <br />`desc` - description displayed in answer bubble (string, optional). If not given - `name` is displayed.
 <br />`portrait` - URL for portrait image (string, only used when action type is 'Dialog')
 <br />`exec` - code to execute once action is selected (string)
